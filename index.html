@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html> 
+<html lang="en">
 
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>portfolio</title>
 
 <link rel="icon" type="image/png" href="images/Neon Code Creator Avatar.png">
@@ -26,7 +28,12 @@
 </span>
     <span>Mohammed / <span class="logo-ai">AI</span></span>
 </a>
-<nav class="nav-links">
+<button class="menu-toggle" type="button" aria-label="Navigation menu" aria-controls="site-menu" aria-expanded="false" hidden>
+    <span></span><span></span><span></span>
+</button>
+<div class="menu-backdrop" aria-hidden="true"></div>
+<div class="nav-menu" id="site-menu">
+<nav class="nav-links" aria-label="Main navigation">
     <a href="#me">Home</a>
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -37,6 +44,8 @@
 <a href="#contact" class="nav-cta">
     Let's Connect ↗
 </a>
+</div>
+</div>
 </header>
   <section class="me" id="me">
 
@@ -117,8 +126,6 @@
     <p class="hero-tags">
         AI AGENTS  /  AUTOMATION  /  CHATBOTS
     </p> 
-
-</div>
 
 </div>
 
@@ -357,6 +364,42 @@
 </div>
 
 
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('#site-menu');
+    const backdrop = document.querySelector('.menu-backdrop');
+    const mobile = window.matchMedia('(max-width: 800px)');
+
+    function setMenu(open) {
+        toggle.setAttribute('aria-expanded', String(open));
+        menu.inert = mobile.matches && !open;
+    }
+
+    function updateNavigation() {
+        toggle.hidden = !mobile.matches;
+        setMenu(false);
+    }
+
+    toggle.addEventListener('click', () => setMenu(menu.inert));
+    backdrop.addEventListener('click', () => {
+        setMenu(false);
+        toggle.focus();
+    });
+    menu.addEventListener('focusout', event => {
+        if (event.relatedTarget !== toggle && !menu.contains(event.relatedTarget)) setMenu(false);
+    });
+    menu.addEventListener('click', event => {
+        if (event.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && mobile.matches && !menu.inert) {
+            setMenu(false);
+            toggle.focus();
+        }
+    });
+    mobile.addEventListener('change', updateNavigation);
+    updateNavigation();
+</script>
 </body>
 
 

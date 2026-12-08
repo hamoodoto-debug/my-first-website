@@ -6,7 +6,7 @@
 .me{
 
      display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     max-width: 1360px;
@@ -901,4 +901,215 @@ html {
 
 .skills-list span:hover {
     transform: translateY(-5px) scale(1.05);
+}
+.nav-menu {
+    display: contents;
+}
+
+.menu-toggle {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-content: center;
+    gap: 5px;
+    background: transparent;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 22px;
+    height: 2px;
+    background: #22D3EE;
+}
+
+.menu-toggle[hidden], .menu-backdrop {
+    display: none;
+}
+
+.me-buttons {
+    flex-wrap: wrap;
+}
+
+.hero-visual {
+    min-width: 0;
+    /* Rotated transparent orbit boxes extend beyond their visible cards. */
+    overflow: clip;
+    padding-block: 32px;
+}
+
+.photo-orbit {
+    width: min(85%, 520px);
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.my-photo, .ring, .orbit {
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.my-photo { width: 61.54%; }
+.ring-1 { width: 75%; }
+.ring-2, .orbit { width: 90.38%; }
+
+.my-text h1 {
+    font-size: clamp(32px, 4.5vw, 60px);
+}
+
+.workflow-node {
+    width: min(85px, 26%);
+}
+
+@media (max-width: 1100px) {
+    .me { gap: 28px; }
+    .orbit-card { min-width: 0; padding: 10px; gap: 8px; }
+}
+
+@media (max-width: 900px) {
+    .me {
+        min-height: auto;
+        gap: 16px;
+    }
+    .my-text h1 { font-size: clamp(28px, 4.4vw, 40px); }
+    .section-header { gap: 12px; }
+    .section-header p { max-width: none; margin: 0; }
+}
+
+@media (max-width: 800px) {
+    .nav-container {
+        min-height: 44px;
+        gap: 12px;
+        padding: 12px 20px;
+    }
+    .menu-toggle { position: relative; z-index: 32; }
+    .menu-toggle[aria-expanded="true"] {
+        position: fixed;
+        top: 12px;
+        right: 20px;
+    }
+    .menu-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        background: rgb(5 10 20 / 60%);
+        opacity: 0;
+    }
+    .nav-menu, .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+    .nav-menu {
+        box-sizing: border-box;
+        position: fixed;
+        inset: 0 0 0 auto;
+        z-index: 31;
+        width: min(82vw, 320px);
+        padding: 78px 20px 28px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        background: #0B1120;
+        border-left: 1px solid #22D3EE55;
+        transform: translateX(100%);
+    }
+    .menu-backdrop, .nav-menu {
+        visibility: hidden;
+        transition: transform .28s ease, opacity .28s ease, visibility 0s .28s;
+    }
+    .menu-toggle[aria-expanded="true"] ~ .nav-menu,
+    .menu-toggle[aria-expanded="true"] ~ .menu-backdrop {
+        visibility: visible;
+        transition-delay: 0s;
+        transform: none;
+        opacity: 1;
+    }
+    .nav-menu a {
+        border: 1px solid #22D3EE66;
+        border-radius: 10px;
+        padding: 14px 16px;
+        color: #E2E8F0;
+        background: #111E32;
+        box-shadow: 0 0 12px #22D3EE20;
+        transition: border-color .2s, box-shadow .2s, color .2s;
+    }
+    .nav-menu a:hover, .nav-menu a:focus-visible {
+        color: #22D3EE;
+        border-color: #8B5CF6;
+        box-shadow: 0 0 16px #8B5CF650;
+    }
+}
+
+@media (max-width: 680px) {
+    .me {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 14px 12px;
+        padding: 28px clamp(14px, 4vw, 24px) 12px;
+    }
+    .my-text { display: contents; }
+    .my-text .hero-intro { grid-row: 1; }
+    .hero-visual { grid-area: 2 / 1; }
+    .my-text h1 {
+        grid-area: 2 / 2;
+        font-size: clamp(22px, 5.5vw, 33px);
+        margin: 0;
+    }
+    .my-text p, .me-buttons { grid-column: 1 / -1; margin: 0; }
+    .my-text p { font-size: 16px; }
+    .my-text .hero-intro, .my-text .hero-tags { font-size: 14px; }
+    .me-buttons { gap: 10px; }
+    .me-buttons a {
+        flex: 1 1 0;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        font-size: clamp(14px, 3.7vw, 17px);
+        padding: 12px 8px;
+    }
+    .photo-orbit { width: min(100%, 400px); }
+    .hero-visual { padding-block: 28px; }
+    .my-photo { width: 76%; }
+    .ring-1 { width: 84%; }
+    /* Give each animated badge its own path above or below the portrait. */
+    .orbit {
+        width: 5%;
+        left: 50%;
+        z-index: 6;
+    }
+    .orbit-1 { top: 99%; }
+    .orbit-2 { top: 1%; }
+    .orbit-card {
+        width: max-content;
+        left: 50%;
+        top: 50%;
+        right: auto;
+        translate: -50% -50%;
+        padding: 4px 5px;
+        gap: 4px;
+    }
+    .orbit-card h4, .orbit-card p { font-size: 10px; }
+    .card-icon { width: 18px; height: 20px; font-size: 11px; }
+    .orbit-card-1 { left: 100%; }
+    .orbit-card-2 { left: 0; }
+    .dot-1 { top: 12%; right: 14%; }
+    .dot-2 { bottom: 16%; left: 14%; }
+    .plus-1 { top: 18%; left: 14%; }
+    .plus-2 { bottom: 14%; right: 11%; }
+}
+
+@media (max-width: 600px) {
+    .about-section { padding-top: 38px; }
+    .project-image { min-height: 210px; height: auto; padding: 18px; }
+    .project-info { padding: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 800px) {
+    .nav-menu, .menu-backdrop { transition: none; }
+}
+
+@media (min-width: 1101px) {
+    .hero-visual { overflow-clip-margin: 16px; }
 }
