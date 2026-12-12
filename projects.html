@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="projects">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Projects — Mohammed, AI Automation Developer</title>
+    <meta name="description" content="JARVIS, an AI appointment agent, and LARA, a computer-store AI agent: projects by Mohammed Barham.">
+    <meta name="theme-color" content="#09090B">
+    <meta property="og:title" content="Projects — Mohammed, AI Automation Developer">
+    <meta property="og:image" content="images/lara-preview.png">
+    <link rel="icon" type="image/png" href="images/Neon Code Creator Avatar.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=Sora:wght@500;600;700&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <script src="js/transitions.js" blocking="render"></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav" data-nav>
+    <div class="nav-bar">
+        <a href="index.html" class="logo" aria-label="Mohammed, AI Automation Developer: home">
+            <span class="logo-mark" aria-hidden="true">Mr<span class="logo-dot">.</span></span>
+            <span class="logo-text">Mohammed <span class="logo-sep">/</span> <span class="logo-ai">AI</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="site-menu">
+            <nav class="nav-links" aria-label="Main">
+                <a href="index.html"><span class="nav-num">01</span>Home</a>
+                <a href="projects.html" aria-current="page"><span class="nav-indicator" aria-hidden="true"></span><span class="nav-num">02</span>Projects</a>
+                <a href="skills.html"><span class="nav-num">03</span>Skills</a>
+            </nav>
+            <a href="#contact" class="btn btn-sm nav-cta">Let's Connect <span class="btn-icon" aria-hidden="true">↗</span></a>
+        </div>
+    </div>
+    <div class="menu-backdrop" aria-hidden="true"></div>
+</header>
+<div class="page-veil" aria-hidden="true"></div>
+
+<main id="main">
+
+    <!-- ============ HEADER ============ -->
+    <section class="projects-hero" aria-labelledby="projects-title">
+        <div class="projects-hero-bg" aria-hidden="true">
+            <span class="em-glow em-glow-a"></span>
+            <span class="em-glow em-glow-b"></span>
+            <div class="em-grid"></div>
+        </div>
+        <div class="container">
+            <span class="eyebrow" data-reveal>02 / Selected work</span>
+            <h1 class="page-title" id="projects-title" data-reveal style="--i:1">Things I've <span class="serif">built.</span></h1>
+            <p class="lead" data-reveal style="--i:2">
+                AI agents I've designed, developed and tested: from the conversation
+                to the tools, data and checks working behind it.
+            </p>
+            <ul class="project-index" data-reveal style="--i:3" aria-label="Jump to a project">
+                <li><a href="#jarvis"><span>01</span> JARVIS</a></li>
+                <li><a href="#lara"><span>02</span> LARA</a></li>
+                <li><a href="#building"><span>03</span> In progress</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECTS ============ -->
+    <section class="featured section" aria-label="Featured projects">
+        <div class="container featured-list">
+
+            <!-- JARVIS -->
+            <article class="project" id="jarvis" aria-labelledby="jarvis-title" data-reveal>
+                <div class="project-frame spotlight">
+                    <div class="project-media">
+                        <!-- Illustrative preview of the booking flow (no screenshot available yet). -->
+                        <div class="mock jarvis-mock" aria-hidden="true">
+                            <div class="mock-top">
+                                <span class="mock-dots"><i></i><i></i><i></i></span>
+                                <span class="mock-title">JARVIS · Appointment Agent</span>
+                                <span class="mock-live">● online</span>
+                            </div>
+                            <div class="mock-body">
+                                <p class="bubble bubble-user">Hi, can I book an appointment tomorrow afternoon?</p>
+                                <p class="bubble bubble-bot">Let me check what's available…</p>
+                                <ul class="tool-steps">
+                                    <li><svg><use href="images/icons.svg#calendar"/></svg>Checking availability</li>
+                                    <li><svg><use href="images/icons.svg#bolt"/></svg>Calculating duration</li>
+                                </ul>
+                                <div class="booking-preview">
+                                    <span class="bp-label">Booking preview</span>
+                                    <div class="bp-row"><span>Day</span><strong>Tomorrow</strong></div>
+                                    <div class="bp-row"><span>Time</span><strong>Afternoon slot</strong></div>
+                                    <div class="bp-row"><span>Status</span><strong class="bp-pending">Awaiting approval</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-num">01</span>
+                            <span class="project-kind">AI Agent · Scheduling</span>
+                        </div>
+                        <h2 class="project-name" id="jarvis-title">JARVIS <span>AI Appointment Agent</span></h2>
+                        <p class="project-desc">
+                            An intelligent appointment scheduling agent that understands customer requests,
+                            checks availability, calculates appointment durations, creates booking previews,
+                            requests human approval and handles booking operations through integrated tools.
+                        </p>
+
+                        <ul class="feature-points">
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Understands booking requests in natural language</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Checks availability and calculates durations</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Shows a booking preview before anything is booked</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Keeps a human in the loop for approval</li>
+                        </ul>
+
+                        <ul class="chips" aria-label="Technologies">
+                            <li class="chip">n8n</li>
+                            <li class="chip">Google Gemini AI</li>
+                            <li class="chip">Supabase</li>
+                            <li class="chip">PostgreSQL</li>
+                            <li class="chip">Google Calendar</li>
+                            <li class="chip">Google Sheets</li>
+                            <li class="chip">JavaScript</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary" data-open-dialog="jarvis-details" aria-haspopup="dialog">
+                                View Project <span class="btn-icon is-right" aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- LARA -->
+            <article class="project project-reverse" id="lara" aria-labelledby="lara-title" data-reveal>
+                <div class="project-frame spotlight">
+                    <div class="project-media">
+                        <div class="shot" data-shot>
+                            <picture>
+                                <source srcset="images/lara-preview.webp" type="image/webp">
+                                <img src="images/lara-preview.png"
+                                     alt="LARA AI chat workspace with Build My PC, Browse Products, Compare Components and Check Stock shortcuts"
+                                     width="1896" height="939" loading="lazy" decoding="async">
+                            </picture>
+                            <div class="shot-fallback" aria-hidden="true">
+                                <span>LARA<em>.</em>AI</span>
+                                <small>Your Personal PC Expert</small>
+                            </div>
+                            <button type="button" class="shot-play" data-open-dialog="lara-details" data-dialog-focus=".dialog-video video" aria-haspopup="dialog" aria-label="Play the LARA demo video">
+                                <svg aria-hidden="true"><use href="images/icons.svg#play"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-num">02</span>
+                            <span class="project-kind">AI Agent · Retail</span>
+                            <span class="project-status">● Functional prototype</span>
+                        </div>
+                        <h2 class="project-name" id="lara-title">LARA <span>Computer Store AI Agent</span></h2>
+                        <p class="project-desc">
+                            An intelligent computer-store assistant that helps customers explore products,
+                            check availability and prices, understand computer components and get build
+                            recommendations based on their requirements and budget, in Arabic or English.
+                        </p>
+
+                        <ul class="feature-points">
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Budget-aware, compatibility-checked PC builds</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Stock and price checks against the catalog</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Side-by-side component comparisons</li>
+                            <li><svg aria-hidden="true"><use href="images/icons.svg#check"/></svg>Conversation memory for follow-up questions</li>
+                        </ul>
+
+                        <ul class="chips" aria-label="Technologies">
+                            <li class="chip">Python</li>
+                            <li class="chip">FastAPI</li>
+                            <li class="chip">Ollama</li>
+                            <li class="chip">Qwen3 8B</li>
+                            <li class="chip">HTML, CSS, JavaScript</li>
+                            <li class="chip">Conversation Memory</li>
+                            <li class="chip">Tool Orchestration</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary" data-open-dialog="lara-details" aria-haspopup="dialog">
+                                View Project <span class="btn-icon is-right" aria-hidden="true">→</span>
+                            </button>
+                            <button type="button" class="btn" data-open-dialog="lara-details" data-dialog-focus=".dialog-video video" aria-haspopup="dialog">
+                                <svg aria-hidden="true" width="16" height="16"><use href="images/icons.svg#play"/></svg>
+                                Demo Video
+                            </button>
+                            <a class="btn" href="https://github.com/hamoodoto-debug/LARA-AI" target="_blank" rel="noopener noreferrer" aria-describedby="lara-access-note">
+                                <svg aria-hidden="true" width="17" height="17"><use href="images/icons.svg#github"/></svg>
+                                GitHub <span class="btn-icon" aria-hidden="true">↗</span>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </div>
+                        <p class="project-note" id="lara-access-note">
+                            <svg aria-hidden="true" width="14" height="14"><use href="images/icons.svg#lock"/></svg>
+                            Repository access is currently restricted.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ============ IN PROGRESS ============ -->
+    <section class="building section" id="building" aria-labelledby="building-title">
+        <div class="container">
+            <div class="section-head">
+                <div data-reveal>
+                    <span class="eyebrow">03 / In progress</span>
+                    <h2 class="section-title" id="building-title">Things I'm <span class="serif">building.</span></h2>
+                </div>
+                <p data-reveal style="--i:1">Current experiments, ongoing projects and learning concepts.</p>
+            </div>
+
+            <div class="mini-grid" data-stagger>
+                <article class="mini-card spotlight" data-reveal>
+                    <div class="mini-media chatbot-preview" aria-hidden="true">
+                        <div class="chat-window">
+                            <div class="chat-top"><span class="mock-dots"><i></i><i></i><i></i></span>AI Store Assistant</div>
+                            <div class="chat-message bot">Hi! How can I help you today?</div>
+                            <div class="chat-message customer">Do you have RTX graphics cards?</div>
+                            <div class="chat-message bot">I can check product availability.</div>
+                            <div class="chat-input">Ask me something… <span>➤</span></div>
+                        </div>
+                    </div>
+                    <div class="mini-body">
+                        <span class="mini-status">● Hands-on project</span>
+                        <h3>AI Store Chatbot</h3>
+                        <p>A store assistant prototype built around customer questions and product data.</p>
+                        <ul class="chips" aria-label="Technologies">
+                            <li class="chip">n8n</li>
+                            <li class="chip">Google Sheets</li>
+                            <li class="chip">Chatbots</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="mini-card spotlight" data-reveal>
+                    <div class="mini-media workflow-preview" aria-hidden="true">
+                        <div class="workflow-nodes">
+                            <div class="workflow-node"><span>⚡</span><small>Trigger</small></div>
+                            <div class="workflow-line"></div>
+                            <div class="workflow-node"><span>✦</span><small>AI Logic</small></div>
+                            <div class="workflow-line"></div>
+                            <div class="workflow-node"><span>✓</span><small>Action</small></div>
+                        </div>
+                    </div>
+                    <div class="mini-body">
+                        <span class="mini-status is-learning">Learning concept</span>
+                        <h3>Workflow Automation</h3>
+                        <p>Exploring ways to connect apps, automate repetitive tasks and save time.</p>
+                        <ul class="chips" aria-label="Technologies">
+                            <li class="chip">n8n</li>
+                            <li class="chip">Automation</li>
+                            <li class="chip">APIs</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CHAPTERS ============ -->
+    <section class="section chapter-section" aria-label="Continue to another page">
+        <div class="container">
+            <div class="chapter-nav" data-stagger>
+                <a class="chapter-link is-prev" data-to="home" href="index.html" data-reveal>
+                    <span class="chapter-dir">Previous · 01</span>
+                    <span class="chapter-title"><span aria-hidden="true">←</span> Home &amp; About</span>
+                    <span class="chapter-desc">Who I am and what I do.</span>
+                </a>
+                <a class="chapter-link" data-to="skills" href="skills.html" data-reveal>
+                    <span class="chapter-dir">Next chapter · 03</span>
+                    <span class="chapter-title">Skills <span aria-hidden="true">→</span></span>
+                    <span class="chapter-desc">The tools behind these projects.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DIALOG: JARVIS ============ -->
+    <dialog class="project-dialog" id="jarvis-details" aria-labelledby="jarvis-details-title">
+        <div class="dialog-header">
+            <div>
+                <span class="project-kind">AI Agent · Scheduling</span>
+                <h2 id="jarvis-details-title">JARVIS <span class="serif">AI Appointment Agent</span></h2>
+            </div>
+            <button type="button" class="dialog-close" data-close-dialog aria-label="Close project details">✕</button>
+        </div>
+        <div class="dialog-body">
+            <p class="dialog-lead">
+                JARVIS is an intelligent appointment scheduling agent. It understands what a customer
+                is asking for, checks availability, calculates how long the appointment needs, and
+                prepares a booking preview. Nothing is booked until a person approves it; the booking
+                itself is then handled through integrated tools.
+            </p>
+
+            <h3>How a request flows</h3>
+            <ol class="architecture-flow" aria-label="How a booking request is handled">
+                <li><span class="flow-step">01</span><div><strong>Understand the request</strong><small>Reads what the customer wants, in their own words</small></div></li>
+                <li><span class="flow-step">02</span><div><strong>Check availability</strong><small>Looks up open times before suggesting anything</small></div></li>
+                <li><span class="flow-step">03</span><div><strong>Calculate the duration</strong><small>Works out how long the appointment needs</small></div></li>
+                <li><span class="flow-step">04</span><div><strong>Create a booking preview</strong><small>Summarises the proposed booking</small></div></li>
+                <li><span class="flow-step">05</span><div><strong>Request human approval</strong><small>A person confirms before the booking goes ahead</small></div></li>
+                <li><span class="flow-step">06</span><div><strong>Handle the booking</strong><small>Carries out the booking operation through integrated tools</small></div></li>
+            </ol>
+
+            <h3>Key features</h3>
+            <ul class="feature-list">
+                <li><strong>Natural-language requests</strong> customers ask for appointments the way they normally would.</li>
+                <li><strong>Availability checks</strong> suggestions are based on actual open times.</li>
+                <li><strong>Duration calculation</strong> each appointment is sized before it is proposed.</li>
+                <li><strong>Booking previews</strong> the proposed booking is shown before anything changes.</li>
+                <li><strong>Human approval</strong> a person stays in control of every booking.</li>
+                <li><strong>Tool integrations</strong> booking operations run through connected tools.</li>
+            </ul>
+
+            <h3>Tech stack</h3>
+            <ul class="chips" aria-label="Technologies">
+                <li class="chip">n8n</li>
+                <li class="chip">Google Gemini AI</li>
+                <li class="chip">Supabase</li>
+                <li class="chip">PostgreSQL</li>
+                <li class="chip">Google Calendar</li>
+                <li class="chip">Google Sheets</li>
+                <li class="chip">JavaScript</li>
+            </ul>
+        </div>
+    </dialog>
+
+    <!-- ============ DIALOG: LARA ============ -->
+    <dialog class="project-dialog" id="lara-details" aria-labelledby="lara-details-title">
+        <div class="dialog-header">
+            <div>
+                <span class="project-status">● Functional prototype</span>
+                <h2 id="lara-details-title">LARA AI <span class="serif">Your Personal PC Expert</span></h2>
+            </div>
+            <button type="button" class="dialog-close" data-close-dialog aria-label="Close project details">✕</button>
+        </div>
+
+        <div class="dialog-body">
+            <figure class="dialog-video">
+                <!-- src is set when the dialog first opens, so the video never loads with the page. -->
+                <video data-src="videos/lara-demo.mp4"
+                       poster="images/lara-preview.png"
+                       width="1280" height="720"
+                       muted loop playsinline controls preload="none"
+                       aria-label="LARA AI demo: a customer chats with Lara to plan a PC build">
+                </video>
+            </figure>
+
+            <p class="dialog-lead">
+                LARA is a conversational AI agent that acts like an experienced
+                PC store consultant, in Arabic or English. It asks about budget and
+                use case, plans a compatible build from catalog data, and keeps the
+                context of the conversation so follow-up questions just work. The
+                model understands and writes; prices, stock, compatibility, totals
+                and memory are handled in Python.
+            </p>
+
+            <h3>Key features</h3>
+            <ul class="feature-list">
+                <li><strong>Requirement discovery</strong> understands budget, workloads, games, resolution and parts the customer already owns.</li>
+                <li><strong>Budget-aware builds</strong> plans complete PCs within budget and checks socket, chipset, memory, cooler and PSU compatibility.</li>
+                <li><strong>Inventory &amp; price checks</strong> verifies stock, prices and order totals against the catalog instead of guessing.</li>
+                <li><strong>Component comparison</strong> compares two to four parts side by side and explains the trade-offs.</li>
+                <li><strong>Upgrades &amp; performance</strong> reviews the last build's value, suggests compatible upgrades and gives clearly labelled performance estimates.</li>
+                <li><strong>Conversation memory</strong> remembers requirements, the last build and recent messages, so follow-ups and corrections update the build.</li>
+                <li><strong>Arabic &amp; English support</strong> detects the customer's language, replies in Jordanian Arabic or English, and switches language on request.</li>
+                <li><strong>Fact-checked replies</strong> checks customer claims against earlier replies and the build, and blocks unverified numbers before they reach the chat.</li>
+            </ul>
+
+            <h3>Architecture</h3>
+            <ol class="architecture-flow" aria-label="How each message is handled">
+                <li><span class="flow-step">01</span><div><strong>Chat interface</strong><small>HTML, CSS &amp; JavaScript web client sends the message</small></div><span class="flow-owner">Web</span></li>
+                <li><span class="flow-step">02</span><div><strong>FastAPI backend</strong><small>Keeps a session per visitor and restores the chat on refresh</small></div><span class="flow-owner">Python</span></li>
+                <li><span class="flow-step">03</span><div><strong>Understand</strong><small>Qwen3 8B on Ollama returns structured JSON: intent, corrections and the facts the customer wrote</small></div><span class="flow-owner is-llm">LLM</span></li>
+                <li><span class="flow-step">04</span><div><strong>Validate &amp; remember</strong><small>Checks each fact against the message, then updates conversation memory</small></div><span class="flow-owner">Python</span></li>
+                <li><span class="flow-step">05</span><div><strong>Decide &amp; call tools</strong><small>Routes the intent to tools: build planner, compatibility, stock &amp; price, comparison, upgrades, performance</small></div><span class="flow-owner">Python</span></li>
+                <li><span class="flow-step">06</span><div><strong>Compose</strong><small>Turns verified results into points, which the model writes up in the customer's language</small></div><span class="flow-owner is-llm">LLM</span></li>
+                <li><span class="flow-step">07</span><div><strong>Validate reply</strong><small>Rejects unverified numbers, cut-off names or repetition; one repair, otherwise a safe fallback</small></div><span class="flow-owner">Python</span></li>
+            </ol>
+
+            <h3>Tech stack</h3>
+            <ul class="chips" aria-label="Technologies">
+                <li class="chip">Python</li>
+                <li class="chip">FastAPI</li>
+                <li class="chip">Ollama</li>
+                <li class="chip">Qwen3 8B</li>
+                <li class="chip">HTML, CSS, JavaScript</li>
+                <li class="chip">Conversation Memory</li>
+                <li class="chip">Tool Orchestration</li>
+            </ul>
+
+            <div class="dialog-actions">
+                <a class="btn" href="https://github.com/hamoodoto-debug/LARA-AI" target="_blank" rel="noopener noreferrer">
+                    <svg aria-hidden="true" width="17" height="17"><use href="images/icons.svg#github"/></svg>
+                    View on GitHub <span class="btn-icon" aria-hidden="true">↗</span>
+                    <span class="sr-only">(opens in a new tab)</span>
+                </a>
+            </div>
+            <p class="project-note">
+                <svg aria-hidden="true" width="14" height="14"><use href="images/icons.svg#lock"/></svg>
+                Source code is hosted on GitHub; repository access is currently restricted.
+                This is a functional prototype running against a demonstration catalog.
+            </p>
+        </div>
+    </dialog>
+</main>
+
+<footer class="site-footer" id="contact">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <span class="eyebrow">Contact</span>
+                <h2 class="footer-title">Have a process worth <span class="serif">automating?</span></h2>
+                <p class="footer-text">I'm always happy to talk through an idea for an agent, a chatbot or a workflow.</p>
+            </div>
+            <div class="contact-actions">
+                <!-- Add more contact links here (email, LinkedIn…) using the same .btn classes. -->
+                <a class="btn btn-primary" href="https://github.com/hamoodoto-debug" target="_blank" rel="noopener noreferrer">
+                    <svg aria-hidden="true" width="18" height="18"><use href="images/icons.svg#github"/></svg>
+                    GitHub <span class="btn-icon" aria-hidden="true">↗</span>
+                    <span class="sr-only">(opens in a new tab)</span>
+                </a>
+                <a class="btn" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Mohammed Barham</p>
+            <nav aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="skills.html">Skills</a>
+            </nav>
+            <p>Designed &amp; built with curiosity ✦</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
