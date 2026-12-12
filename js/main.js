@@ -129,6 +129,19 @@
         revealItems.forEach(function (el) { el.removeAttribute('data-reveal'); });
     }
 
+    /* ---------- Pause off-screen decoration ----------
+       Looping background animations stop while their section can't be seen,
+       so the browser only animates what is on screen. */
+    var motionZones = document.querySelectorAll('.hero, .projects-hero, .skills-hero, .building');
+    if ('IntersectionObserver' in window && motionZones.length) {
+        var zoneObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                entry.target.classList.toggle('is-paused', !entry.isIntersecting);
+            });
+        }, { rootMargin: '100px 0px' });
+        motionZones.forEach(function (zone) { zoneObserver.observe(zone); });
+    }
+
     /* ---------- Project detail dialogs ---------- */
     var closeDialog = function (dialog) {
         if (!dialog.open || dialog.classList.contains('is-closing')) return;

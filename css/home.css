@@ -22,14 +22,12 @@
 .glow {
     position: absolute;
     border-radius: 50%;
-    filter: blur(70px);
     opacity: 0.55;
-    will-change: transform;
 }
 .glow-a {
     width: 46vw; height: 46vw; max-width: 640px; max-height: 640px;
     right: -6vw; top: 4%;
-    background: radial-gradient(circle, rgba(14, 165, 233, 0.55), transparent 65%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.5), rgba(14, 165, 233, 0.12) 40%, transparent 70%);
     animation: drift-a 18s ease-in-out infinite alternate;
 }
 .glow-b {
@@ -182,8 +180,7 @@
     position: absolute;
     inset: 8%;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(56, 189, 248, 0.45), rgba(14, 165, 233, 0.12) 55%, transparent 70%);
-    filter: blur(24px);
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.4), rgba(14, 165, 233, 0.12) 50%, transparent 72%);
     animation: halo-pulse 6s ease-in-out infinite;
 }
 @keyframes halo-pulse { 50% { opacity: 0.65; transform: scale(1.04); } }
@@ -205,7 +202,6 @@
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-    filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.9)) drop-shadow(0 0 28px rgba(14, 165, 233, 0.55));
     animation: spin 14s linear infinite;
 }
 
@@ -215,7 +211,11 @@
     border-radius: 50%;
     overflow: hidden;
     background: #0B1120;
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 30px 60px -20px rgba(0, 0, 0, 0.8);
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+        0 0 0 10px rgba(56, 189, 248, 0.06),
+        0 0 34px 6px rgba(56, 189, 248, 0.5),
+        0 0 80px 10px rgba(14, 165, 233, 0.28);
 }
 .portrait img {
     width: 100%;
@@ -248,11 +248,9 @@
     padding: 11px;
     border-radius: 14px;
     color: #E0F2FE;
-    background: linear-gradient(160deg, rgba(56, 189, 248, 0.22), rgba(11, 17, 32, 0.75));
+    background: linear-gradient(160deg, rgba(36, 92, 130, 0.95), rgba(11, 17, 32, 0.95));
     border: 1px solid rgba(56, 189, 248, 0.38);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 8px 22px -8px rgba(14, 165, 233, 0.8);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
     animation: spin 60s linear infinite reverse, bob 5s ease-in-out infinite;
 }
 .orbit-item:nth-child(2n) .orbit-bubble { animation-delay: 0s, -2.5s; }
@@ -268,11 +266,9 @@
     gap: 10px;
     padding: 10px 14px 10px 10px;
     border-radius: 14px;
-    background: rgba(11, 17, 32, 0.6);
+    background: linear-gradient(160deg, rgba(30, 41, 59, 0.92), rgba(11, 17, 32, 0.92));
     border: 1px solid rgba(255, 255, 255, 0.12);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 14px 34px -12px rgba(0, 0, 0, 0.8);
-    -webkit-backdrop-filter: blur(14px) saturate(150%);
-    backdrop-filter: blur(14px) saturate(150%);
     line-height: 1.25;
     animation: float 7s ease-in-out infinite;
 }
@@ -436,8 +432,6 @@
     background: linear-gradient(160deg, rgba(56, 189, 248, 0.09), rgba(17, 24, 39, 0.6) 45%);
     border: 1px solid rgba(56, 189, 248, 0.2);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 30px 70px -40px rgba(14, 165, 233, 0.6);
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
 }
 .process-title {
     font-size: 0.78rem;

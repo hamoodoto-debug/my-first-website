@@ -21,13 +21,11 @@ body { background: #09090B; }
 .em-glow {
     position: absolute;
     border-radius: 50%;
-    filter: blur(80px);
-    will-change: transform;
 }
 .em-glow-a {
     width: 52vw; max-width: 720px; aspect-ratio: 1;
     left: 50%; top: -38%;
-    background: radial-gradient(circle, rgba(16, 185, 129, 0.34), transparent 65%);
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.3), rgba(16, 185, 129, 0.08) 40%, transparent 70%);
     animation: em-drift 20s ease-in-out infinite alternate;
 }
 .em-glow-b {

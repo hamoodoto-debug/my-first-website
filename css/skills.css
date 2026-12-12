@@ -23,11 +23,10 @@ body { background: #0D0D0D; }
     max-width: 1100px;
     aspect-ratio: 1.6;
     transform: translateX(-50%);
-    background: radial-gradient(50% 50% at 50% 50%, rgba(212, 175, 55, 0.2), rgba(212, 175, 55, 0.05) 45%, transparent 70%);
-    filter: blur(30px);
+    background: radial-gradient(50% 50% at 50% 50%, rgba(212, 175, 55, 0.18), rgba(212, 175, 55, 0.05) 45%, transparent 72%);
     animation: gold-breathe 12s ease-in-out infinite;
 }
-@keyframes gold-breathe { 50% { opacity: 0.7; transform: translateX(-50%) scale(1.05); } }
+@keyframes gold-breathe { 50% { opacity: 0.7; } }
 /* Fine diagonal pinstripes, like brushed metal. */
 .gold-lines {
     position: absolute;

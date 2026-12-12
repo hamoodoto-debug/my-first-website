@@ -259,8 +259,8 @@ ul, ol { margin: 0; padding: 0; }
         inset 0 1px 0 rgba(255, 255, 255, 0.07),
         0 10px 40px -12px rgba(0, 0, 0, 0.7),
         0 0 0 1px rgba(var(--accent-rgb), 0.04);
-    -webkit-backdrop-filter: blur(18px) saturate(160%);
-    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    backdrop-filter: blur(12px) saturate(150%);
     transition: background var(--dur-med) var(--ease-out), box-shadow var(--dur-med) var(--ease-out);
 }
 .site-nav.is-scrolled .nav-bar {
@@ -496,8 +496,8 @@ ul, ol { margin: 0; padding: 0; }
         inset 0 1px 0 rgba(255, 255, 255, 0.22),
         inset 0 -1px 0 rgba(0, 0, 0, 0.25),
         0 10px 28px -12px rgba(var(--btn-rgb), 0.55);
-    -webkit-backdrop-filter: blur(14px) saturate(150%);
-    backdrop-filter: blur(14px) saturate(150%);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
     transition:
         transform var(--dur-fast) var(--ease-out),
         box-shadow var(--dur-med) var(--ease-out),
@@ -776,6 +776,12 @@ html.is-entering .site-footer {
     animation: page-enter 600ms var(--ease-out) both;
 }
 @keyframes page-enter { from { opacity: 0; transform: translateY(16px); } }
+
+/* Decorative loops pause while their section is off screen or the tab is hidden. */
+.is-paused,
+.is-paused *,
+.is-paused *::before,
+.is-paused *::after { animation-play-state: paused !important; }
 
 /* ---------- 12. Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
